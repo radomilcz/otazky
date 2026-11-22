@@ -41,4 +41,5 @@ bloky:
         slova, srdce a ruce?
       - Místo remcání tenhle týden pochval, poděkuj nebo doporuč dál. Kým dnes
         začneš?
+video: https://www.youtube.com/watch?v=kP5ZbP_qIWk
 ---
