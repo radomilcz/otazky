@@ -16,7 +16,7 @@ bloky:
 - nazev: atmosféra
   otazky:
   - Neptej se, co by udělal Ježíš. Kde vidíš, co v lidech kolem tebe dělá už dnes?
-  - Žijeme v roce 2026, ne ve skanzenu. Kde se ti daří dýchat Boží atmosféru?
+  - Žijeme v roce 2026, ne ve skanzenu. V čem potřebuješ obnovu myšlení?
   - Bůh zná náš jazyk, humor a kulturu. Jaký vtip, film nebo píseň ti ho připomíná?
   - Jdeš za živým Pastýřem, nebo jen opakuješ naučené kroky bez hudby?
 - nazev: náskok
