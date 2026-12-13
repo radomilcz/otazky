@@ -5,6 +5,7 @@ dil: 31
 datum: 2026-12-13
 citat: Neptej se, co by Ježíš udělal. Dívej se, co právě dělá.
 zdroj: 31. Buď fanoušek 3
+video: https://youtu.be/t1IWCQr_7pM
 koncept: false
 bloky:
 - nazev: fíkovník
